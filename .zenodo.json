@@ -1,0 +1,19 @@
+{
+  "title": "3D Quasilinear Anisotropic Tensor Calderon Logarithmic Stability (Lean 4.36.0)",
+  "upload_type": "software",
+  "description": "Standalone 27-module Lean 4.36.0 + Mathlib formalization of O((log(1/delta))^(-3)) L^2 stability for A_1(x) in -div((I + sum_(k=1)^N u^k A_k(x)) grad u) = 0 on (0, pi)^3 with N-independent constants, small-data Neumann-map well-posedness, and distinct-A_1 non-vacuity witness.",
+  "creators": [
+    {
+      "name": "Niedzielski, Skyler"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Calderon problem",
+    "quasilinear elliptic PDE",
+    "anisotropic tensor",
+    "logarithmic stability",
+    "inverse problems"
+  ]
+}

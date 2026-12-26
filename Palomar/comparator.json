@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "QuasiTensorCalderon3DChallenge.quasilinear_tensor_calderon_log_stability_3d",
+    "QuasiTensorCalderon3DChallenge.quasilinear_tensor_neumann_map_wellposed_3d",
+    "QuasiTensorCalderon3DChallenge.quasilinear_tensor_distinct_pair_neumann_close_witness_3d"
+  ],
+  "definition_names": [
+    "QuasiTensorCalderon3DChallenge.R3",
+    "QuasiTensorCalderon3DChallenge.cubeQ",
+    "QuasiTensorCalderon3DChallenge.cubeQc",
+    "QuasiTensorCalderon3DChallenge.cubeK",
+    "QuasiTensorCalderon3DChallenge.pd",
+    "QuasiTensorCalderon3DChallenge.pdW",
+    "QuasiTensorCalderon3DChallenge.lap",
+    "QuasiTensorCalderon3DChallenge.lapW",
+    "QuasiTensorCalderon3DChallenge.sineCoeff",
+    "QuasiTensorCalderon3DChallenge.faceSq",
+    "QuasiTensorCalderon3DChallenge.TCoeff",
+    "QuasiTensorCalderon3DChallenge.TEntryOK",
+    "QuasiTensorCalderon3DChallenge.TClass",
+    "QuasiTensorCalderon3DChallenge.tFlux",
+    "QuasiTensorCalderon3DChallenge.IsHarmData",
+    "QuasiTensorCalderon3DChallenge.C4Le",
+    "QuasiTensorCalderon3DChallenge.k1Norm",
+    "QuasiTensorCalderon3DChallenge.X2NormLe",
+    "QuasiTensorCalderon3DChallenge.IsSmallSolT",
+    "QuasiTensorCalderon3DChallenge.TNeumannClose",
+    "QuasiTensorCalderon3DChallenge.a1L2Diff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
